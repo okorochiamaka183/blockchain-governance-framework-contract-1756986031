@@ -9,6 +9,11 @@ requirements = []
 path = 'contracts/decentralized-decision-making-and-voting.clar'
 clarity_version = 2
 epoch = 2.5
+
+[contracts.stakeholder-representation-and-participation]
+path = 'contracts/stakeholder-representation-and-participation.clar'
+clarity_version = 2
+epoch = 2.5
 [repl.analysis]
 passes = ['check_checker']
 
